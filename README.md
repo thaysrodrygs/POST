@@ -5,22 +5,22 @@ Este projeto é uma API RESTful desenvolvida em Spring Boot que permite a criaç
 ## Objetivo
 Implementar um endpoint `POST` utilizando `@PostMapping` e `@RequestBody` para receber, validar e registrar um novo filme no sistema.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 * **Java 17**
 * **Spring Boot 3.x**
 * **Maven**
 
-## 🚀 Como Executar
+## Como Executar
 1. Clone o repositório ou baixe o código-fonte.
 2. Execute a aplicação pela sua IDE ou usando o comando no terminal:
    `./mvnw spring-boot:run`
 3. A API estará rodando em `http://localhost:8080`.
 
-## 🧪 Como Testar no Postman / Thunder Client
+## Como Testar no Postman / Thunder Client
 Para testar a criação de filmes, utilize uma ferramenta de requisições HTTP configurando o método para **POST** na URL:
 `http://localhost:8080/api/v1/filmes`
 
-### ✅ Teste de Sucesso (Status 201 - Created)
+### Teste de Sucesso (Status 201 - Created)
 Envie o seguinte JSON válido no corpo (Body) da requisição:
 
 ```json
